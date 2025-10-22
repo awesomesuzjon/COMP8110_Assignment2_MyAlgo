@@ -1,0 +1,12 @@
+{
+  "jobs": [
+    { "id": "J1", "arrival_time": 0, "duration": 5, "required_cores": 2 },
+    { "id": "J2", "arrival_time": 2, "duration": 3, "required_cores": 1 },
+    { "id": "J3", "arrival_time": 4, "duration": 6, "required_cores": 2 },
+    { "id": "J4", "arrival_time": 6, "duration": 4, "required_cores": 1 }
+  ],
+  "servers": [
+    { "id": "S1", "total_cores": 2, "cost_per_time": 1.0 },
+    { "id": "S2", "total_cores": 4, "cost_per_time": 1.5 }
+  ]
+}

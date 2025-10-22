@@ -1,0 +1,44 @@
+{
+    "num_jobs": 5,
+    "avg_turnaround": 5.0,
+    "avg_waiting": 1.4,
+    "makespan": 11.0,
+    "utilisation": {
+        "0": 0.7272727272727273,
+        "1": 0.9090909090909091
+    },
+    "total_cost": 7.0,
+    "assignments": [
+        {
+            "job_id": "j1",
+            "server_id": 0,
+            "start": 0,
+            "finish": 5.0
+        },
+        {
+            "job_id": "j2",
+            "server_id": 1,
+            "start": 1,
+            "finish": 4.0
+        },
+        {
+            "job_id": "j3",
+            "server_id": 1,
+            "start": 4.0,
+            "finish": 11.0
+        },
+        {
+            "job_id": "j4",
+            "server_id": 0,
+            "start": 5.0,
+            "finish": 7.0
+        },
+        {
+            "job_id": "j5",
+            "server_id": 0,
+            "start": 7.0,
+            "finish": 8.0
+        }
+    ],
+    "algo": "myalgo"
+}
