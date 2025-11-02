@@ -1,17 +1,21 @@
 # src/metrics.py
-
-
 from typing import List, Dict
-from src.models import Job, Server
+from src.modelsData import Job, Server
 
-# src/metrics.py
-
-def compute_metrics(jobs, servers, assignments):
+def compute_metrics(jobs: List[Job], servers: List[Server], assignments: List[Dict]):
     n = len(jobs)
+    if n == 0:
+        return {}
+
+    # Average Turnaround Time
     avg_turnaround = sum(j.finish - j.arrival_time for j in jobs) / n
+    # Average Waiting Time
     avg_waiting = sum(j.start - j.arrival_time for j in jobs) / n
+    # Makespan
     makespan = max(j.finish for j in jobs)
-    utilisation = {s.id: s.total_busy_time / makespan for s in servers}
+    # Resource Utilisation per server
+    utilisation = {s.id: (s.total_busy_time / makespan * 100 if makespan else 0) for s in servers}
+    # Total Rental Cost
     total_cost = sum(s.total_busy_time * s.cost_per_time for s in servers)
 
     return {

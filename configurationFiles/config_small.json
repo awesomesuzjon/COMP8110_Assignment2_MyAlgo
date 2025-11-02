@@ -1,0 +1,12 @@
+{
+  "servers": [
+    {"id": "S1", "cpu_capacity": 2, "cost_per_time": 1.0},
+    {"id": "S2", "cpu_capacity": 4, "cost_per_time": 1.5}
+  ],
+  "jobs": [
+    {"id": "J1", "arrival": 0, "duration": 5, "cpu": 2},
+    {"id": "J2", "arrival": 2, "duration": 3, "cpu": 1},
+    {"id": "J3", "arrival": 4, "duration": 6, "cpu": 2},
+    {"id": "J4", "arrival": 6, "duration": 4, "cpu": 1}
+  ]
+}

@@ -2,42 +2,42 @@
     "num_jobs": 5,
     "avg_turnaround": 5.0,
     "avg_waiting": 1.4,
-    "makespan": 11.0,
+    "makespan": 11,
     "utilisation": {
-        "0": 0.7272727272727273,
-        "1": 0.9090909090909091
+        "0": 72.72727272727273,
+        "1": 90.9090909090909
     },
     "total_cost": 7.0,
     "assignments": [
         {
             "job_id": "j1",
             "server_id": 0,
-            "start": 0,
-            "finish": 5.0
+            "start_time": 0,
+            "finish_time": 5
         },
         {
             "job_id": "j2",
             "server_id": 1,
-            "start": 1,
-            "finish": 4.0
+            "start_time": 1,
+            "finish_time": 4
         },
         {
             "job_id": "j3",
             "server_id": 1,
-            "start": 4.0,
-            "finish": 11.0
+            "start_time": 4,
+            "finish_time": 11
         },
         {
             "job_id": "j4",
             "server_id": 0,
-            "start": 5.0,
-            "finish": 7.0
+            "start_time": 5,
+            "finish_time": 7
         },
         {
             "job_id": "j5",
             "server_id": 0,
-            "start": 7.0,
-            "finish": 8.0
+            "start_time": 7,
+            "finish_time": 8
         }
     ],
     "algo": "myalgo"

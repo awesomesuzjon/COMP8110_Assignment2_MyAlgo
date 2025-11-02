@@ -13,9 +13,9 @@ class Job:
     def from_dict(cls, d):
         return cls(
             job_id=d.get("id"),
-            arrival=d.get("arrival", 0),
+            arrival=d.get("arrival", d.get("arrival_time", 0)),
             duration=d.get("duration", 1),
-            cpu=d.get("cpu", 1)
+            cpu=d.get("cpu", d.get("required_cores", 1))
         )
 
 
